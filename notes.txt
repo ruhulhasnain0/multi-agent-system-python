@@ -1,0 +1,6 @@
+Small businesses lose customers when replies come late.
+An AI receptionist answers common questions and books appointments.
+The receptionist uses business hours, services and prices from a knowledge file.
+A human owner checks the bookings and handles difficult questions.
+Start with one simple task, test it with real questions, then add more tasks.
+Keep customer data private and never promise results you cannot prove.

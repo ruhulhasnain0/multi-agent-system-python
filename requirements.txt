@@ -1,0 +1,3 @@
+# Offline mode needs nothing (Python standard library only).
+# Live CrewAI mode only:
+crewai

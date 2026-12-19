@@ -1,0 +1,37 @@
+== AGENT 1: RESEARCHER ==
+Notes sentences read: 6
+Top keywords: questions, receptionist, small, businesses, lose
+Key points handed to Writer: 2
+  * Small businesses lose customers when replies come late.
+  * An AI receptionist answers common questions and books appointments.
+
+== AGENT 2: WRITER ==
+Why AI receptionists for small businesses matters
+
+- Small businesses lose customers when replies come late.
+- An AI receptionist answers common questions and books appointments.
+
+Start small, test with real questions, and keep a human in charge.
+
+== AGENT 3: REVIEWER ==
+  [PASS] Keywords used: 5/5
+  [FAIL] Word count in range 40-120: 38
+  [PASS] No banned claims found: True
+  [PASS] Human-in-charge line present
+Reviewer score: 3/4 - NEEDS REVISION
+
+== WRITER REVISES (Reviewer feedback) ==
+Why AI receptionists for small businesses matters
+
+- Small businesses lose customers when replies come late.
+- An AI receptionist answers common questions and books appointments.
+
+Start small, test with real questions, and keep a human in charge.
+Fast replies help customers, and clear limits keep the business safe and in control.
+
+== AGENT 3: REVIEWER (second check) ==
+  [PASS] Keywords used: 5/5
+  [PASS] Word count in range 40-120: 52
+  [PASS] No banned claims found: True
+  [PASS] Human-in-charge line present
+Reviewer score: 4/4 - APPROVED
